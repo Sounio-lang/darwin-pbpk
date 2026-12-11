@@ -1,10 +1,10 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
-title: "Darwin PBPK Platform: AI-Powered Pharmacokinetic Prediction with Validated Dataset"
-version: 1.0.1
-date-released: 2025-11-08
+title: "Darwin PBPK v2.0: Epistemic Pharmacokinetics, Bioresorbable Biomaterials & 28-Organ Closed-Loop Circulation in Sounio"
+version: 2.0.0
+date-released: 2026-12-11
 doi: 10.5281/zenodo.17536674
-repository-code: "https://github.com/agourakis82/darwin-pbpk-platform"
+repository-code: "https://github.com/Sounio-lang/darwin-pbpk"
 license: MIT
 type: software
 
@@ -16,32 +16,27 @@ authors:
     orcid: "https://orcid.org/0000-0002-8596-5097"
 
 abstract: >
-  Darwin PBPK Platform v1.0.1 is a state-of-the-art deep learning system for
-  predicting physiologically-based pharmacokinetic (PBPK) parameters
-  using multi-modal molecular representations. NEW in v1.0.1: Validated PBPK
-  dataset publication with complete metadata, experimental validation protocols,
-  and quality assurance documentation. The platform integrates ChemBERTa embeddings
-  (768d), molecular graphs via PyTorch Geometric (20 node + 7 edge features), and
-  RDKit molecular descriptors (25 features) to predict fraction unbound (Fu),
-  volume of distribution (Vd), and clearance (CL) with high accuracy (target R² > 0.55).
-  Trained on 44,779 compounds from ChEMBL and Therapeutics Data Commons (TDC), the
-  system employs advanced GNN architectures (GAT + TransformerConv with 4 attention
-  heads each) with multi-task learning and physics-informed PhysioQM constraints.
-  Includes dataset documentation, validation metrics, and reproducibility protocols
-  for drug discovery pipelines and Q1 publication in computational chemistry and
-  machine learning journals (Nature Machine Intelligence, JAMA, Journal of Medicinal Chemistry).
+  Darwin PBPK v2.0 (Master's Dissertation Release, PUC-SP Sorocaba — Biomaterials
+  and Regenerative Medicine) unifies a 5-layer computational architecture in Sounio:
+  (L1) autocatalytic aliphatic polyester hydrolysis, intraporous bicarbonate-buffered pH,
+  Gibson-Ashby + percolation mechanics, and Avrami neotissue handoff verified against
+  a C++23 twin (max_rel_delta = 4.994e-13); (L2a) triphasic burst/diffusion/bulk-erosion
+  release coupled to local/systemic PBPK; (L2b) 14-compartment adaptive Tsit5 PBPK with
+  exact rb_ratio flux mass conservation and corrected 0.392 mg Cypher-class sirolimus
+  stent loading; (L2c) 28-organ closed-loop circulatory PBPK (circ28, L-stable Alexander
+  1977 SDIRK, saturable FKBP12 erythrocyte binding, 4-stage Erlang gut transit) coupled
+  to bioresorbable scaffold release with 3-pool mass conservation to 5.24e-15 and 2nd-order
+  Hessian GUM variance propagation; and (L3) compile-time Knightian refusal (error[E314])
+  and Mondrian conformal weaning prediction.
 
 keywords:
   - PBPK
   - pharmacokinetics
-  - drug discovery
-  - deep learning
-  - graph neural networks
-  - ChemBERTa
-  - multi-task learning
-  - ADMET
-  - computational chemistry
-  - PyTorch Geometric
-  - dataset publication
-  - validation protocols
-
+  - biomaterials
+  - bioresorbable scaffolds
+  - sirolimus
+  - drug-eluting stent
+  - epistemic computing
+  - GUM uncertainty propagation
+  - Knightian uncertainty
+  - Sounio
