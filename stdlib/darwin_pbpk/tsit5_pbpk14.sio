@@ -15,71 +15,71 @@
 // BUTCHER TABLEAU COEFFICIENTS (Tsitouras 5(4))
 // ============================================================================
 
-fn tsit5_c2() -> f64 { return 0.161 }
-fn tsit5_c3() -> f64 { return 0.327 }
-fn tsit5_c4() -> f64 { return 0.9 }
-fn tsit5_c5() -> f64 { return 0.9800255409045097 }
-fn tsit5_c6() -> f64 { return 1.0 }
-fn tsit5_c7() -> f64 { return 1.0 }
+pub fn tsit5_c2() -> f64 { return 0.161 }
+pub fn tsit5_c3() -> f64 { return 0.327 }
+pub fn tsit5_c4() -> f64 { return 0.9 }
+pub fn tsit5_c5() -> f64 { return 0.9800255409045097 }
+pub fn tsit5_c6() -> f64 { return 1.0 }
+pub fn tsit5_c7() -> f64 { return 1.0 }
 
-fn tsit5_a21() -> f64 { return 0.161 }
-fn tsit5_a31() -> f64 { return 0.0 - 0.008480655492356989 }
-fn tsit5_a32() -> f64 { return 0.335480655492357 }
-fn tsit5_a41() -> f64 { return 2.8971530571054935 }
-fn tsit5_a42() -> f64 { return 0.0 - 6.359448489975075 }
-fn tsit5_a43() -> f64 { return 4.3622954328695815 }
-fn tsit5_a51() -> f64 { return 5.325864828439257 }
-fn tsit5_a52() -> f64 { return 0.0 - 11.748883564062828 }
-fn tsit5_a53() -> f64 { return 7.4955393428898365 }
-fn tsit5_a54() -> f64 { return 0.0 - 0.09249506636175525 }
-fn tsit5_a61() -> f64 { return 5.86145544294642 }
-fn tsit5_a62() -> f64 { return 0.0 - 12.92096931784711 }
-fn tsit5_a63() -> f64 { return 8.159367898576159 }
-fn tsit5_a64() -> f64 { return 0.0 - 0.071584973281401 }
-fn tsit5_a65() -> f64 { return 0.0 - 0.028269050394068383 }
-fn tsit5_a71() -> f64 { return 0.09646076681806523 }
-fn tsit5_a72() -> f64 { return 0.01 }
-fn tsit5_a73() -> f64 { return 0.4798896504144996 }
-fn tsit5_a74() -> f64 { return 1.379008574103742 }
-fn tsit5_a75() -> f64 { return 0.0 - 3.290069515436081 }
-fn tsit5_a76() -> f64 { return 2.324710524099774 }
+pub fn tsit5_a21() -> f64 { return 0.161 }
+pub fn tsit5_a31() -> f64 { return 0.0 - 0.008480655492356989 }
+pub fn tsit5_a32() -> f64 { return 0.335480655492357 }
+pub fn tsit5_a41() -> f64 { return 2.8971530571054935 }
+pub fn tsit5_a42() -> f64 { return 0.0 - 6.359448489975075 }
+pub fn tsit5_a43() -> f64 { return 4.3622954328695815 }
+pub fn tsit5_a51() -> f64 { return 5.325864828439257 }
+pub fn tsit5_a52() -> f64 { return 0.0 - 11.748883564062828 }
+pub fn tsit5_a53() -> f64 { return 7.4955393428898365 }
+pub fn tsit5_a54() -> f64 { return 0.0 - 0.09249506636175525 }
+pub fn tsit5_a61() -> f64 { return 5.86145544294642 }
+pub fn tsit5_a62() -> f64 { return 0.0 - 12.92096931784711 }
+pub fn tsit5_a63() -> f64 { return 8.159367898576159 }
+pub fn tsit5_a64() -> f64 { return 0.0 - 0.071584973281401 }
+pub fn tsit5_a65() -> f64 { return 0.0 - 0.028269050394068383 }
+pub fn tsit5_a71() -> f64 { return 0.09646076681806523 }
+pub fn tsit5_a72() -> f64 { return 0.01 }
+pub fn tsit5_a73() -> f64 { return 0.4798896504144996 }
+pub fn tsit5_a74() -> f64 { return 1.379008574103742 }
+pub fn tsit5_a75() -> f64 { return 0.0 - 3.290069515436081 }
+pub fn tsit5_a76() -> f64 { return 2.324710524099774 }
 
-fn tsit5_b1() -> f64 { return 0.09646076681806523 }
-fn tsit5_b2() -> f64 { return 0.01 }
-fn tsit5_b3() -> f64 { return 0.4798896504144996 }
-fn tsit5_b4() -> f64 { return 1.379008574103742 }
-fn tsit5_b5() -> f64 { return 0.0 - 3.290069515436081 }
-fn tsit5_b6() -> f64 { return 2.324710524099774 }
-fn tsit5_b7() -> f64 { return 0.0 }
+pub fn tsit5_b1() -> f64 { return 0.09646076681806523 }
+pub fn tsit5_b2() -> f64 { return 0.01 }
+pub fn tsit5_b3() -> f64 { return 0.4798896504144996 }
+pub fn tsit5_b4() -> f64 { return 1.379008574103742 }
+pub fn tsit5_b5() -> f64 { return 0.0 - 3.290069515436081 }
+pub fn tsit5_b6() -> f64 { return 2.324710524099774 }
+pub fn tsit5_b7() -> f64 { return 0.0 }
 
-fn tsit5_e1() -> f64 { return 0.00178001105222577714 }
-fn tsit5_e2() -> f64 { return 0.0008164344596567469 }
-fn tsit5_e3() -> f64 { return 0.0 - 0.007880878010261995 }
-fn tsit5_e4() -> f64 { return 0.1447110071732629 }
-fn tsit5_e5() -> f64 { return 0.0 - 0.5823571654525552 }
-fn tsit5_e6() -> f64 { return 0.45808210592918697 }
-fn tsit5_e7() -> f64 { return 0.0 - 0.01515151515151515 }
+pub fn tsit5_e1() -> f64 { return 0.00178001105222577714 }
+pub fn tsit5_e2() -> f64 { return 0.0008164344596567469 }
+pub fn tsit5_e3() -> f64 { return 0.0 - 0.007880878010261995 }
+pub fn tsit5_e4() -> f64 { return 0.1447110071732629 }
+pub fn tsit5_e5() -> f64 { return 0.0 - 0.5823571654525552 }
+pub fn tsit5_e6() -> f64 { return 0.45808210592918697 }
+pub fn tsit5_e7() -> f64 { return 0.0 - 0.01515151515151515 }
 
 // ============================================================================
 // HELPER FUNCTIONS
 // ============================================================================
 
-fn abs_f64(x: f64) -> f64 {
+pub fn abs_f64(x: f64) -> f64 {
     if x < 0.0 { return 0.0 - x }
     return x
 }
 
-fn max_f64(a: f64, b: f64) -> f64 {
+pub fn max_f64(a: f64, b: f64) -> f64 {
     if a > b { return a }
     return b
 }
 
-fn min_f64(a: f64, b: f64) -> f64 {
+pub fn min_f64(a: f64, b: f64) -> f64 {
     if a < b { return a }
     return b
 }
 
-fn sqrt_f64(x: f64) -> f64 {
+pub fn sqrt_f64(x: f64) -> f64 with Mut, Div, Panic {
     if x <= 0.0 { return 0.0 }
     var y = x
     y = 0.5 * (y + x / y)
@@ -95,7 +95,7 @@ fn sqrt_f64(x: f64) -> f64 {
     return y
 }
 
-fn fifth_root(x: f64) -> f64 {
+fn fifth_root(x: f64) -> f64 with Mut, Div, Panic {
     if x <= 0.0 { return 0.0 }
     var y = 1.0
     y = y - (y * y * y * y * y - x) / (5.0 * y * y * y * y)
@@ -116,56 +116,81 @@ fn fifth_root(x: f64) -> f64 {
 //          6=muscle, 7=adipose, 8=gut, 9=skin, 10=bone, 11=spleen,
 //          12=pancreas, 13=other
 
-struct PBPKState14 {
-    blood: f64,
-    liver: f64,
-    kidney: f64,
-    brain: f64,
-    heart: f64,
-    lung: f64,
-    muscle: f64,
-    adipose: f64,
-    gut: f64,
-    skin: f64,
-    bone: f64,
-    spleen: f64,
-    pancreas: f64,
-    other: f64
+pub struct PBPKState14 {
+    pub blood: f64,
+    pub liver: f64,
+    pub kidney: f64,
+    pub brain: f64,
+    pub heart: f64,
+    pub lung: f64,
+    pub muscle: f64,
+    pub adipose: f64,
+    pub gut: f64,
+    pub skin: f64,
+    pub bone: f64,
+    pub spleen: f64,
+    pub pancreas: f64,
+    pub other: f64
 }
 
-fn pbpk_state_zero() -> PBPKState14 {
+pub fn pbpk_state_zero() -> PBPKState14 {
     return PBPKState14 {
-        blood: 0.0, liver: 0.0, kidney: 0.0, brain: 0.0, heart: 0.0,
-        lung: 0.0, muscle: 0.0, adipose: 0.0, gut: 0.0, skin: 0.0,
-        bone: 0.0, spleen: 0.0, pancreas: 0.0, other: 0.0
+        blood: 0.0,
+        liver: 0.0,
+        kidney: 0.0,
+        brain: 0.0,
+        heart: 0.0,
+        lung: 0.0,
+        muscle: 0.0,
+        adipose: 0.0,
+        gut: 0.0,
+        skin: 0.0,
+        bone: 0.0,
+        spleen: 0.0,
+        pancreas: 0.0,
+        other: 0.0
     }
 }
 
 fn pbpk_state_add(a: PBPKState14, b: PBPKState14) -> PBPKState14 {
     return PBPKState14 {
-        blood: a.blood + b.blood, liver: a.liver + b.liver,
-        kidney: a.kidney + b.kidney, brain: a.brain + b.brain,
-        heart: a.heart + b.heart, lung: a.lung + b.lung,
-        muscle: a.muscle + b.muscle, adipose: a.adipose + b.adipose,
-        gut: a.gut + b.gut, skin: a.skin + b.skin,
-        bone: a.bone + b.bone, spleen: a.spleen + b.spleen,
-        pancreas: a.pancreas + b.pancreas, other: a.other + b.other
+        blood: a.blood + b.blood,
+        liver: a.liver + b.liver,
+        kidney: a.kidney + b.kidney,
+        brain: a.brain + b.brain,
+        heart: a.heart + b.heart,
+        lung: a.lung + b.lung,
+        muscle: a.muscle + b.muscle,
+        adipose: a.adipose + b.adipose,
+        gut: a.gut + b.gut,
+        skin: a.skin + b.skin,
+        bone: a.bone + b.bone,
+        spleen: a.spleen + b.spleen,
+        pancreas: a.pancreas + b.pancreas,
+        other: a.other + b.other
     }
 }
 
 fn pbpk_state_scale(s: PBPKState14, factor: f64) -> PBPKState14 {
     return PBPKState14 {
-        blood: s.blood * factor, liver: s.liver * factor,
-        kidney: s.kidney * factor, brain: s.brain * factor,
-        heart: s.heart * factor, lung: s.lung * factor,
-        muscle: s.muscle * factor, adipose: s.adipose * factor,
-        gut: s.gut * factor, skin: s.skin * factor,
-        bone: s.bone * factor, spleen: s.spleen * factor,
-        pancreas: s.pancreas * factor, other: s.other * factor
+        blood: s.blood * factor,
+        liver: s.liver * factor,
+        kidney: s.kidney * factor,
+        brain: s.brain * factor,
+        heart: s.heart * factor,
+        lung: s.lung * factor,
+        muscle: s.muscle * factor,
+        adipose: s.adipose * factor,
+        gut: s.gut * factor,
+        skin: s.skin * factor,
+        bone: s.bone * factor,
+        spleen: s.spleen * factor,
+        pancreas: s.pancreas * factor,
+        other: s.other * factor
     }
 }
 
-fn pbpk_state_total_mass(s: PBPKState14, prm: PBPKParams14) -> f64 {
+pub fn pbpk_state_total_mass(s: PBPKState14, prm: PBPKParams14) -> f64 {
     return s.blood * prm.v_blood + s.liver * prm.v_liver + s.kidney * prm.v_kidney
          + s.brain * prm.v_brain + s.heart * prm.v_heart + s.lung * prm.v_lung
          + s.muscle * prm.v_muscle + s.adipose * prm.v_adipose + s.gut * prm.v_gut
@@ -177,64 +202,64 @@ fn pbpk_state_total_mass(s: PBPKState14, prm: PBPKParams14) -> f64 {
 // PBPK PARAMETERS
 // ============================================================================
 
-struct PBPKParams14 {
+pub struct PBPKParams14 {
     // Volumes (L) - 70kg adult reference
-    v_blood: f64,
-    v_liver: f64,
-    v_kidney: f64,
-    v_brain: f64,
-    v_heart: f64,
-    v_lung: f64,
-    v_muscle: f64,
-    v_adipose: f64,
-    v_gut: f64,
-    v_skin: f64,
-    v_bone: f64,
-    v_spleen: f64,
-    v_pancreas: f64,
-    v_other: f64,
+    pub v_blood: f64,
+    pub v_liver: f64,
+    pub v_kidney: f64,
+    pub v_brain: f64,
+    pub v_heart: f64,
+    pub v_lung: f64,
+    pub v_muscle: f64,
+    pub v_adipose: f64,
+    pub v_gut: f64,
+    pub v_skin: f64,
+    pub v_bone: f64,
+    pub v_spleen: f64,
+    pub v_pancreas: f64,
+    pub v_other: f64,
 
     // Blood flows (L/h)
-    q_liver: f64,
-    q_kidney: f64,
-    q_brain: f64,
-    q_heart: f64,
-    q_lung: f64,
-    q_muscle: f64,
-    q_adipose: f64,
-    q_gut: f64,
-    q_skin: f64,
-    q_bone: f64,
-    q_spleen: f64,
-    q_pancreas: f64,
-    q_other: f64,
+    pub q_liver: f64,
+    pub q_kidney: f64,
+    pub q_brain: f64,
+    pub q_heart: f64,
+    pub q_lung: f64,
+    pub q_muscle: f64,
+    pub q_adipose: f64,
+    pub q_gut: f64,
+    pub q_skin: f64,
+    pub q_bone: f64,
+    pub q_spleen: f64,
+    pub q_pancreas: f64,
+    pub q_other: f64,
 
     // Partition coefficients (Kp)
-    kp_liver: f64,
-    kp_kidney: f64,
-    kp_brain: f64,
-    kp_heart: f64,
-    kp_lung: f64,
-    kp_muscle: f64,
-    kp_adipose: f64,
-    kp_gut: f64,
-    kp_skin: f64,
-    kp_bone: f64,
-    kp_spleen: f64,
-    kp_pancreas: f64,
-    kp_other: f64,
+    pub kp_liver: f64,
+    pub kp_kidney: f64,
+    pub kp_brain: f64,
+    pub kp_heart: f64,
+    pub kp_lung: f64,
+    pub kp_muscle: f64,
+    pub kp_adipose: f64,
+    pub kp_gut: f64,
+    pub kp_skin: f64,
+    pub kp_bone: f64,
+    pub kp_spleen: f64,
+    pub kp_pancreas: f64,
+    pub kp_other: f64,
 
     // Clearance (L/h)
-    cl_hepatic: f64,
-    cl_renal: f64,
+    pub cl_hepatic: f64,
+    pub cl_renal: f64,
 
     // Blood binding
-    fu_plasma: f64,
-    rb_ratio: f64
+    pub fu_plasma: f64,
+    pub rb_ratio: f64
 }
 
 // Default parameters for 70kg adult
-fn default_pbpk_params() -> PBPKParams14 {
+pub fn default_pbpk_params() -> PBPKParams14 {
     return PBPKParams14 {
         // Volumes (L)
         v_blood: 5.0,
@@ -292,69 +317,143 @@ fn default_pbpk_params() -> PBPKParams14 {
     }
 }
 
+// Validate PBPK parameters are physically plausible.
+// Returns 0 if valid, or a positive error code indicating the first violation.
+pub fn pbpk_params_validate(prm: PBPKParams14) -> i32 with Mut, Div, Panic {
+    if prm.v_blood    <= 0.0 { return 1 }
+    if prm.v_liver    <= 0.0 { return 2 }
+    if prm.v_kidney   <= 0.0 { return 3 }
+    if prm.v_brain    <= 0.0 { return 4 }
+    if prm.v_heart    <= 0.0 { return 5 }
+    if prm.v_lung     <= 0.0 { return 6 }
+    if prm.v_muscle   <= 0.0 { return 7 }
+    if prm.v_adipose  <= 0.0 { return 8 }
+    if prm.v_gut      <= 0.0 { return 9 }
+    if prm.v_skin     <= 0.0 { return 10 }
+    if prm.v_bone     <= 0.0 { return 11 }
+    if prm.v_spleen   <= 0.0 { return 12 }
+    if prm.v_pancreas <= 0.0 { return 13 }
+    if prm.v_other    <= 0.0 { return 14 }
+
+    if prm.q_liver    < 0.0 { return 15 }
+    if prm.q_kidney   < 0.0 { return 16 }
+    if prm.q_brain    < 0.0 { return 17 }
+    if prm.q_heart    < 0.0 { return 18 }
+    if prm.q_lung     < 0.0 { return 19 }
+    if prm.q_muscle   < 0.0 { return 20 }
+    if prm.q_adipose  < 0.0 { return 21 }
+    if prm.q_gut      < 0.0 { return 22 }
+    if prm.q_skin     < 0.0 { return 23 }
+    if prm.q_bone     < 0.0 { return 24 }
+    if prm.q_spleen   < 0.0 { return 25 }
+    if prm.q_pancreas < 0.0 { return 26 }
+    if prm.q_other    < 0.0 { return 27 }
+
+    if prm.kp_liver    <= 0.0 { return 28 }
+    if prm.kp_kidney   <= 0.0 { return 29 }
+    if prm.kp_brain    <= 0.0 { return 30 }
+    if prm.kp_heart    <= 0.0 { return 31 }
+    if prm.kp_lung     <= 0.0 { return 32 }
+    if prm.kp_muscle   <= 0.0 { return 33 }
+    if prm.kp_adipose  <= 0.0 { return 34 }
+    if prm.kp_gut      <= 0.0 { return 35 }
+    if prm.kp_skin     <= 0.0 { return 36 }
+    if prm.kp_bone     <= 0.0 { return 37 }
+    if prm.kp_spleen   <= 0.0 { return 38 }
+    if prm.kp_pancreas <= 0.0 { return 39 }
+    if prm.kp_other    <= 0.0 { return 40 }
+
+    if prm.cl_hepatic < 0.0 { return 41 }
+    if prm.cl_renal   < 0.0 { return 42 }
+
+    if prm.fu_plasma <= 0.0 || prm.fu_plasma > 1.0 { return 43 }
+    if prm.rb_ratio  <= 0.0 { return 44 }
+
+    return 0
+}
+
 // ============================================================================
 // PBPK ODE SYSTEM
 // ============================================================================
 
-fn pbpk_ode(st: PBPKState14, t: f64, prm: PBPKParams14) -> PBPKState14 {
+pub fn pbpk_ode(st: PBPKState14, t: f64, prm: PBPKParams14) -> PBPKState14 with Mut, Div, Panic {
     let c_blood = st.blood
     let c_plasma = c_blood / prm.rb_ratio
     let c_unbound = c_plasma * prm.fu_plasma
 
-    // Derivatives for each compartment
+    // Derivatives for each compartment.
+    // Venous whole-blood concentration leaving tissue i in equilibrium with
+    // tissue i is C_blood,venous = C_tissue * rb_ratio / Kp_i = C_tissue / (Kp_i / rb_ratio).
+    // Both d_tissue (+flux / V_tissue) and d_blood (-flux / V_blood) use the
+    // exact same mass flux Q_i * (C_blood - C_tissue * rb_ratio / Kp_i) so
+    // total mass is conserved identically (dM_total/dt == 0 when CL = 0)
+    // for any rb_ratio > 0.
     var d_blood = 0.0
 
-    // Liver: dC/dt = (Q/V)(C_plasma - C/Kp)
-    let d_liver = (prm.q_liver / prm.v_liver) * (c_plasma - st.liver / prm.kp_liver)
-    d_blood = d_blood - (prm.q_liver / prm.v_blood) * prm.rb_ratio * (c_plasma - st.liver / prm.kp_liver)
+    // Liver
+    let flux_liver = prm.q_liver * (c_blood - st.liver * prm.rb_ratio / prm.kp_liver)
+    let d_liver = flux_liver / prm.v_liver
+    d_blood = d_blood - flux_liver / prm.v_blood
 
     // Kidney
-    let d_kidney = (prm.q_kidney / prm.v_kidney) * (c_plasma - st.kidney / prm.kp_kidney)
-    d_blood = d_blood - (prm.q_kidney / prm.v_blood) * prm.rb_ratio * (c_plasma - st.kidney / prm.kp_kidney)
+    let flux_kidney = prm.q_kidney * (c_blood - st.kidney * prm.rb_ratio / prm.kp_kidney)
+    let d_kidney = flux_kidney / prm.v_kidney
+    d_blood = d_blood - flux_kidney / prm.v_blood
 
     // Brain
-    let d_brain = (prm.q_brain / prm.v_brain) * (c_plasma - st.brain / prm.kp_brain)
-    d_blood = d_blood - (prm.q_brain / prm.v_blood) * prm.rb_ratio * (c_plasma - st.brain / prm.kp_brain)
+    let flux_brain = prm.q_brain * (c_blood - st.brain * prm.rb_ratio / prm.kp_brain)
+    let d_brain = flux_brain / prm.v_brain
+    d_blood = d_blood - flux_brain / prm.v_blood
 
     // Heart
-    let d_heart = (prm.q_heart / prm.v_heart) * (c_plasma - st.heart / prm.kp_heart)
-    d_blood = d_blood - (prm.q_heart / prm.v_blood) * prm.rb_ratio * (c_plasma - st.heart / prm.kp_heart)
+    let flux_heart = prm.q_heart * (c_blood - st.heart * prm.rb_ratio / prm.kp_heart)
+    let d_heart = flux_heart / prm.v_heart
+    d_blood = d_blood - flux_heart / prm.v_blood
 
     // Lung
-    let d_lung = (prm.q_lung / prm.v_lung) * (c_plasma - st.lung / prm.kp_lung)
-    d_blood = d_blood - (prm.q_lung / prm.v_blood) * prm.rb_ratio * (c_plasma - st.lung / prm.kp_lung)
+    let flux_lung = prm.q_lung * (c_blood - st.lung * prm.rb_ratio / prm.kp_lung)
+    let d_lung = flux_lung / prm.v_lung
+    d_blood = d_blood - flux_lung / prm.v_blood
 
     // Muscle
-    let d_muscle = (prm.q_muscle / prm.v_muscle) * (c_plasma - st.muscle / prm.kp_muscle)
-    d_blood = d_blood - (prm.q_muscle / prm.v_blood) * prm.rb_ratio * (c_plasma - st.muscle / prm.kp_muscle)
+    let flux_muscle = prm.q_muscle * (c_blood - st.muscle * prm.rb_ratio / prm.kp_muscle)
+    let d_muscle = flux_muscle / prm.v_muscle
+    d_blood = d_blood - flux_muscle / prm.v_blood
 
     // Adipose
-    let d_adipose = (prm.q_adipose / prm.v_adipose) * (c_plasma - st.adipose / prm.kp_adipose)
-    d_blood = d_blood - (prm.q_adipose / prm.v_blood) * prm.rb_ratio * (c_plasma - st.adipose / prm.kp_adipose)
+    let flux_adipose = prm.q_adipose * (c_blood - st.adipose * prm.rb_ratio / prm.kp_adipose)
+    let d_adipose = flux_adipose / prm.v_adipose
+    d_blood = d_blood - flux_adipose / prm.v_blood
 
     // Gut
-    let d_gut = (prm.q_gut / prm.v_gut) * (c_plasma - st.gut / prm.kp_gut)
-    d_blood = d_blood - (prm.q_gut / prm.v_blood) * prm.rb_ratio * (c_plasma - st.gut / prm.kp_gut)
+    let flux_gut = prm.q_gut * (c_blood - st.gut * prm.rb_ratio / prm.kp_gut)
+    let d_gut = flux_gut / prm.v_gut
+    d_blood = d_blood - flux_gut / prm.v_blood
 
     // Skin
-    let d_skin = (prm.q_skin / prm.v_skin) * (c_plasma - st.skin / prm.kp_skin)
-    d_blood = d_blood - (prm.q_skin / prm.v_blood) * prm.rb_ratio * (c_plasma - st.skin / prm.kp_skin)
+    let flux_skin = prm.q_skin * (c_blood - st.skin * prm.rb_ratio / prm.kp_skin)
+    let d_skin = flux_skin / prm.v_skin
+    d_blood = d_blood - flux_skin / prm.v_blood
 
     // Bone
-    let d_bone = (prm.q_bone / prm.v_bone) * (c_plasma - st.bone / prm.kp_bone)
-    d_blood = d_blood - (prm.q_bone / prm.v_blood) * prm.rb_ratio * (c_plasma - st.bone / prm.kp_bone)
+    let flux_bone = prm.q_bone * (c_blood - st.bone * prm.rb_ratio / prm.kp_bone)
+    let d_bone = flux_bone / prm.v_bone
+    d_blood = d_blood - flux_bone / prm.v_blood
 
     // Spleen
-    let d_spleen = (prm.q_spleen / prm.v_spleen) * (c_plasma - st.spleen / prm.kp_spleen)
-    d_blood = d_blood - (prm.q_spleen / prm.v_blood) * prm.rb_ratio * (c_plasma - st.spleen / prm.kp_spleen)
+    let flux_spleen = prm.q_spleen * (c_blood - st.spleen * prm.rb_ratio / prm.kp_spleen)
+    let d_spleen = flux_spleen / prm.v_spleen
+    d_blood = d_blood - flux_spleen / prm.v_blood
 
     // Pancreas
-    let d_pancreas = (prm.q_pancreas / prm.v_pancreas) * (c_plasma - st.pancreas / prm.kp_pancreas)
-    d_blood = d_blood - (prm.q_pancreas / prm.v_blood) * prm.rb_ratio * (c_plasma - st.pancreas / prm.kp_pancreas)
+    let flux_pancreas = prm.q_pancreas * (c_blood - st.pancreas * prm.rb_ratio / prm.kp_pancreas)
+    let d_pancreas = flux_pancreas / prm.v_pancreas
+    d_blood = d_blood - flux_pancreas / prm.v_blood
 
     // Other
-    let d_other = (prm.q_other / prm.v_other) * (c_plasma - st.other / prm.kp_other)
-    d_blood = d_blood - (prm.q_other / prm.v_blood) * prm.rb_ratio * (c_plasma - st.other / prm.kp_other)
+    let flux_other = prm.q_other * (c_blood - st.other * prm.rb_ratio / prm.kp_other)
+    let d_other = flux_other / prm.v_other
+    d_blood = d_blood - flux_other / prm.v_blood
 
     // Hepatic clearance (unbound drug)
     d_blood = d_blood - (prm.cl_hepatic / prm.v_blood) * c_unbound * prm.rb_ratio
@@ -363,10 +462,20 @@ fn pbpk_ode(st: PBPKState14, t: f64, prm: PBPKParams14) -> PBPKState14 {
     d_blood = d_blood - (prm.cl_renal / prm.v_blood) * c_unbound * prm.rb_ratio
 
     return PBPKState14 {
-        blood: d_blood, liver: d_liver, kidney: d_kidney, brain: d_brain,
-        heart: d_heart, lung: d_lung, muscle: d_muscle, adipose: d_adipose,
-        gut: d_gut, skin: d_skin, bone: d_bone, spleen: d_spleen,
-        pancreas: d_pancreas, other: d_other
+        blood: d_blood,
+        liver: d_liver,
+        kidney: d_kidney,
+        brain: d_brain,
+        heart: d_heart,
+        lung: d_lung,
+        muscle: d_muscle,
+        adipose: d_adipose,
+        gut: d_gut,
+        skin: d_skin,
+        bone: d_bone,
+        spleen: d_spleen,
+        pancreas: d_pancreas,
+        other: d_other
     }
 }
 
@@ -374,12 +483,12 @@ fn pbpk_ode(st: PBPKState14, t: f64, prm: PBPKParams14) -> PBPKState14 {
 // TSIT5 STEP FOR 14-COMPARTMENT SYSTEM
 // ============================================================================
 
-struct Tsit5StepResult14 {
-    state_new: PBPKState14,
-    err: PBPKState14
+pub struct Tsit5StepResult14 {
+    pub state_new: PBPKState14,
+    pub err: PBPKState14
 }
 
-fn tsit5_step_pbpk(st_in: PBPKState14, t: f64, dt: f64, prm: PBPKParams14) -> Tsit5StepResult14 {
+pub fn tsit5_step_pbpk(st_in: PBPKState14, t: f64, dt: f64, prm: PBPKParams14) -> Tsit5StepResult14 with Mut, Div, Panic {
     // Stage 1
     let k1 = pbpk_ode(st_in, t, prm)
 
@@ -446,13 +555,13 @@ fn tsit5_step_pbpk(st_in: PBPKState14, t: f64, dt: f64, prm: PBPKParams14) -> Ts
 // ERROR NORM AND STEP SIZE CONTROL
 // ============================================================================
 
-fn compute_error_norm_14(
+pub fn compute_error_norm_14(
     err: PBPKState14,
     state_old: PBPKState14,
     state_new: PBPKState14,
     rtol: f64,
     atol: f64
-) -> f64 {
+) -> f64 with Mut, Div, Panic {
     // RMS error norm: sqrt(1/N * sum((err_i / scale_i)^2))
     // scale_i = atol + rtol * max(|old_i|, |new_i|)
 
@@ -492,7 +601,7 @@ fn compute_error_norm_14(
     return sqrt_f64(sum_sq / 14.0)
 }
 
-fn optimal_step_14(dt: f64, err_norm: f64, safety: f64, max_growth: f64, min_shrink: f64) -> f64 {
+pub fn optimal_step_14(dt: f64, err_norm: f64, safety: f64, max_growth: f64, min_shrink: f64) -> f64 with Mut, Div, Panic {
     if err_norm <= 0.0 {
         return dt * max_growth
     }
@@ -505,19 +614,19 @@ fn optimal_step_14(dt: f64, err_norm: f64, safety: f64, max_growth: f64, min_shr
 // SOLVER CONFIGURATION AND SOLUTION
 // ============================================================================
 
-struct ODEConfig14 {
-    rtol: f64,
-    atol: f64,
-    dt_init: f64,
-    dt_min: f64,
-    dt_max: f64,
-    max_steps: i64,
-    safety: f64,
-    max_growth: f64,
-    min_shrink: f64
+pub struct ODEConfig14 {
+    pub rtol: f64,
+    pub atol: f64,
+    pub dt_init: f64,
+    pub dt_min: f64,
+    pub dt_max: f64,
+    pub max_steps: i64,
+    pub safety: f64,
+    pub max_growth: f64,
+    pub min_shrink: f64
 }
 
-fn default_ode_config() -> ODEConfig14 {
+pub fn default_ode_config() -> ODEConfig14 {
     return ODEConfig14 {
         rtol: 0.01,            // 1% relative tolerance (looser for PBPK)
         atol: 0.0001,          // 1e-4
@@ -531,31 +640,65 @@ fn default_ode_config() -> ODEConfig14 {
     }
 }
 
-struct PBPKSolution14 {
-    success: bool,
-    nsteps: i64,
-    nfeval: i64,
-    nreject: i64,
-    t_final: f64,
-    state_final: PBPKState14
+// tight_ode_config: pharmacologically-motivated tolerances for
+// tail-phase accuracy (e.g., brain/plasma TAC).  atol=1e-10 keeps the
+// error norm sensitive to trace concentrations ~ng/mL; rtol=1e-6
+// matches Simcyp / NONMEM defaults for PBPK integration.  Use when
+// the workflow exposes tail-phase concentrations (> ~24h for
+// rapamycin), where the default config's atol=1e-4 drifts the error
+// norm below its intended relative regime and produces spurious
+// non-monotone decay + tiny negative concentrations from RK step
+// error.
+pub fn tight_ode_config() -> ODEConfig14 {
+    return ODEConfig14 {
+        rtol: 0.000001,        // 1e-6
+        atol: 0.0000000001,    // 1e-10
+        dt_init: 0.001,
+        dt_min: 0.0000000001,  // 1e-10
+        dt_max: 0.5,
+        max_steps: 10000000,   // 1e7
+        safety: 0.9,
+        max_growth: 5.0,
+        min_shrink: 0.1
+    }
+}
+
+pub struct PBPKSolution14 {
+    pub success: bool,
+    pub nsteps: i64,
+    pub nfeval: i64,
+    pub nreject: i64,
+    pub t_final: f64,
+    pub state_final: PBPKState14
 }
 
 // ============================================================================
 // MAIN SOLVER
 // ============================================================================
 
-fn solve_pbpk14(
+pub fn solve_pbpk14(
     dose_mg: f64,
     t_end: f64,
     prm: PBPKParams14,
     cfg: ODEConfig14
-) -> PBPKSolution14 {
+) -> PBPKSolution14 with Mut, Div, Panic {
     // Initial condition: all drug in blood compartment
     let c0_blood = dose_mg / prm.v_blood
     var st = PBPKState14 {
-        blood: c0_blood, liver: 0.0, kidney: 0.0, brain: 0.0, heart: 0.0,
-        lung: 0.0, muscle: 0.0, adipose: 0.0, gut: 0.0, skin: 0.0,
-        bone: 0.0, spleen: 0.0, pancreas: 0.0, other: 0.0
+        blood: c0_blood,
+        liver: 0.0,
+        kidney: 0.0,
+        brain: 0.0,
+        heart: 0.0,
+        lung: 0.0,
+        muscle: 0.0,
+        adipose: 0.0,
+        gut: 0.0,
+        skin: 0.0,
+        bone: 0.0,
+        spleen: 0.0,
+        pancreas: 0.0,
+        other: 0.0
     }
 
     var t = 0.0
@@ -587,7 +730,7 @@ fn solve_pbpk14(
         dt = max_f64(cfg.dt_min, min_f64(cfg.dt_max, dt))
 
         // Fail-safe: if too many rejections, something is wrong
-        if nreject > 1000 {
+        if nreject > 10000 {
             return PBPKSolution14 {
                 success: false,
                 nsteps: nsteps,
